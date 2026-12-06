@@ -1,18 +1,16 @@
 <div align="center">
 
-# 📚 IITM BS Study Guides & Exam Prep (`ct-md`)
+<img src="./assets/hero.svg" width="100%" alt="Study Guides Index"/>
 
-**Curated Markdown masterclasses, theory summaries, and solved problem banks for IIT Madras BS courses (CT, Java, MAD 1, Python OPPE 2, and Stats 2).**
+<a href="https://github.com/chilkotikartik/ct-md"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Study%20Guides%20Index%20%E2%80%94%20Open%20Source%20%C2%B7%20Full-Stack%20%C2%B7%20GitHub%3B-%20Open%20any%20.md%20file%20directly%20on%20GitHub%20for%20clean%20rendered%20math%2C%20code%20blocks%2C%20and%20formatted%20t...%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Study Guides Index animated summary"/></a>
 
-[![Markdown](https://img.shields.io/badge/Format-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)](#)
-[![Subjects](https://img.shields.io/badge/Subjects-5_Courses-3B82F6?style=flat-square)](#)
-[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
+<img src="https://img.shields.io/badge/Open%20Source-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Open Source"/> <img src="https://img.shields.io/badge/Full-Stack-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Full-Stack"/> <img src="https://img.shields.io/badge/GitHub-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="GitHub"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📖 Study Guides Index
+## Study Guides Index
 
 | Subject | Document | Focus |
 |---|---|---|
@@ -24,9 +22,9 @@
 | **Python (OPPE 2)** | [OPPE2_Full_Theory.md](OPPE2_Full_Theory.md) | Complete OPPE 2 theory guide with questions & solutions |
 | **Statistics 2** | [stats2_problems_solutions.md](stats2_problems_solutions.md) | Quiz 2 high-yield problems with detailed solutions |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 💡 How to Use
+## How to Use
 
 - Open any `.md` file directly on GitHub for clean rendered math, code blocks, and formatted tables.
 - Clone locally to search across notes or convert to PDF for offline revision:
@@ -34,3 +32,11 @@
 ```bash
 git clone https://github.com/chilkotikartik/ct-md.git
 ```
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=STUDY%20GUIDES%20INDEX%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
